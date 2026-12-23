@@ -1,0 +1,10 @@
+# Secrets stay local: copy .env.example to .env
+.env
+
+# Dart and Flutter build output
+build/
+.dart_tool/
+
+# Machine-specific Flutter files
+.flutter-plugins-dependencies
+local.properties

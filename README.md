@@ -53,7 +53,7 @@ For the full directory tree and per-file responsibilities, see [`digifarm_projec
 
 ### Environment
 
-Create `.env` files in both `digifarm_app/` and `digifarm_backend/`. See the env section in [`digifarm_project_structure.md`](./digifarm_project_structure.md) for the full list of required variables (Supabase, Firebase, Daraja, Africa's Talking, OpenWeather).
+Copy `.env.example` to `.env` in both `digifarm_app/` and `digifarm_backend/`, then fill in your own keys. See the env section in [`digifarm_project_structure.md`](./digifarm_project_structure.md) for the full list of required variables (Supabase, Firebase, Daraja, Africa's Talking, OpenWeather).
 
 ### Run the app
 
